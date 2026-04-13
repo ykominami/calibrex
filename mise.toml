@@ -1,0 +1,7 @@
+[tools]
+gemini = "latest"
+go = "latest"
+npm = "latest"
+pnpm = "latest"
+python = "latest"
+yarn = "latest"

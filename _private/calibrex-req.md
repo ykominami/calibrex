@@ -1,0 +1,1 @@
+CLAUDE.mdに基づきcalibrexの外部仕様書を作成して
